@@ -1,0 +1,7 @@
+name: moving-tag-action
+description: A test fixture for fullstack-school/locked-workflows. Its tags are moved on purpose.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo "moving-tag-action is running commit C, from a rewritten history"
